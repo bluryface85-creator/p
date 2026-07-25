@@ -5,3 +5,4 @@ Telethon==1.44.0
 user_agent
 fake_useragent
 faker
+Flask
