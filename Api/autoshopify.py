@@ -5,7 +5,6 @@ import threading
 API_URLS = [
     "https://ripchk.xyz/autoshopify",
     "http://5.45.185.33:5000/autoshopify"
-    "http://localhost:5000/autoshopify"
 ]
 
 _lock = threading.Lock()
